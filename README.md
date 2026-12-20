@@ -6,7 +6,8 @@ Splunkbase link https://splunkbase.splunk.com/app/8377
 
 The **TA-mcp-jsonrpc** Technology Add-on enables Splunk to ingest, parse, and analyze JSON-RPC protocol messages from Model Context Protocol (MCP) servers. MCP servers provide AI assistants with tool capabilities like file operations, API access, database queries, and more.
 
-**Version:** 0.1.4
+**Version:** 0.1.4 (released 2026-12-20)  
+**Compatibility:** Tested on Splunk Enterprise 10.6.2, vetted for Splunk Cloud via AppInspect, 2026-12-20  
 **Author:** Rod Soto <rod@rodsoto.net>
 **License:** MIT
 
